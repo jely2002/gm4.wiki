@@ -8,8 +8,8 @@ Here you can find an overview of all the Gamemode 4 modules and if they are/will
 | Better Fire | Yes | In development
 | Better Slime Blocks | No | Not started
 | Blast Furnaces | Yes | In development
-| Block Compressors | Np | Not started
-| Boots of Ostara | No | Not started
+| Block Compressors | Yes | Not started
+| Boots of Ostara | Yes | Not started
 | Disassemblers | Yes | In development
 | Equivalent Exchange | Yes | In development
 | Master Crafting | Yes | Done
@@ -17,28 +17,28 @@ Here you can find an overview of all the Gamemode 4 modules and if they are/will
 | Standard Crafting | Yes | Done
 | Custom Terrain (all modules) | No | Not started
 | Desire Lines | Yes | In development
-| Enchantment Extractors | No | Not started
-| Ender Hoppers | No | Not started
+| Enchantment Extractors | Yes | Not started
+| Ender Hoppers | Yes | Not started
 | Enderman Support Class | Yes | In development
-| Heart Canisters | Yes | Done
+| Heart Canisters | Yes | In development
 | Ink Spitting Squid | Yes | Done
-| Lightning Rods | No | Not started
-| Liquid Tanks | No | Not started
+| Lightning Rods | Yes | Not started
+| Liquid Tanks | Yes | Not started
 | Mob conversion | No | Not started
-| Phantom Scarecrows | No | Not started
-| Pig Tractors | No | Not started
-| Potion Swords | No | Not started
-| Shroomites | No | Not started
+| Phantom Scarecrows | Yes | Not started
+| Pig Tractors | Yes | Not started
+| Potion Swords | Yes | Not started
+| Shroomites | Yes | Not started
 | Social Creepers | No | Not started
 | Soul Probes | No | Not started
-| Spawner Minecarts | No | Not started
+| Spawner Minecarts | Yes | Not started
 | Speed Paths | Yes | Done
-| Sunken Treasure | No | Not started
-| Sweethearts | No | Not started
+| Sunken Treasure | Yes | Not started
+| Sweethearts | Yes | Not started
 | TNT Landmines | Yes | Not started
 | Trapped Signs | Yes | Not started
-| Undead Players | No | Not started
+| Undead Players | Yes | Not started
 | Vertical Rails | Yes | Not started
 | Weighted Armour | Yes | In development
-| XP Storage | No | Not started
+| XP Storage | Yes | Not started
 | Zauber Cauldrons | Yes | Not started
