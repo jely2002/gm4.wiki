@@ -15,14 +15,14 @@ Here you can find an overview of all the Gamemode 4 modules and if they are/will
 | Master Crafting | Yes | Done
 | Record Crafting | Yes | Done
 | Standard Crafting | Yes | Done
-| Orbis (all modules) | No | In development
+| Orbis (all modules) | Yes | In development
 | Desire Lines | Yes | In development
 | Enchantment Extractors | Yes | Not started
-| Ender Hoppers | Yes | Not started
+| Ender Hoppers | Yes | Done
 | Enderman Support Class | Yes | In development
 | Heart Canisters | Yes | In development
 | Ink Spitting Squid | Yes | Done
-| Lightning Rods | Yes | Not started
+| Lightning Rods | Yes | Done
 | Liquid Tanks | Yes | Not started
 | Mob conversion | No | Not started
 | Phantom Scarecrows | Yes | Not started
@@ -30,13 +30,13 @@ Here you can find an overview of all the Gamemode 4 modules and if they are/will
 | Potion Swords | Yes | Not started
 | Shroomites | Yes | Not started
 | Social Creepers | No | Not started
-| Soul Probes | No | Not started
-| Spawner Minecarts | Yes | Not started
+| Soul Probes | Yes | Done
+| Spawner Minecarts | Yes | Done
 | Speed Paths | Yes | Done
 | Sunken Treasure | Yes | Not started
 | Sweethearts | Yes | Not started
 | TNT Landmines | Yes | Not started
-| Trapped Signs | Yes | Not started
+| Trapped Signs | Yes | Done
 | Undead Players | Yes | Not started
 | Vertical Rails | Yes | Not started
 | Weighted Armour | Yes | In development
