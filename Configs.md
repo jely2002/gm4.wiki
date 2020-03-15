@@ -1,4 +1,3 @@
-# Gamemode 4 Configs
 Gamemode 4 uses two config files in its plugin folder.
 
 The first file: [config.yml](https://github.com/jely2002/gm4/wiki/config_yml), reside all the settings you are allowed to change. Such as enabling/disabling a certain module, or changing settings for a certain module. 
