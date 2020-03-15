@@ -1,4 +1,3 @@
-# Gamemode 4 commands
 This plugin does not have a lot of commands. But we have included a list of commands you can use:
 
 **/gm4**  
