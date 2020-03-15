@@ -10,6 +10,7 @@ This module allows you to craft custom items using a special crafting table. Rec
 * Blast Furnaces
 * Block Compressors
 * Disassemblers
+* Equivalent Exchange
 * Heart Canisters
 * Lightning Rods
 * Relocators
