@@ -1,4 +1,3 @@
-# Config.yml
 This file contains all the settings for Gamemode 4. All settings are ordered per module. You have the option to disable a modules as well.
 
 **Config.yml**
