@@ -17,5 +17,5 @@ This module adds the ability to craft the following items.
 | Diamond Horse Armor | Diamond, Leather | <img src="https://gm4.maximumfx.nl/images/Crafting_Recipes/Empty.png" width="216" height="124"> | 
 | Wooden Planks | Matching Wooden Stairs | <img src="https://gm4.maximumfx.nl/images/Crafting_Recipes/Empty.png" width="216" height="124"> |
 | Enchanted Golden Apple | Gold Block, Apple | <img src="https://gm4.maximumfx.nl/images/Crafting_Recipes/Empty.png" width="216" height="124"> |
-| Smooth Stone or Smooth Sandstone or Smooth Red Sandstone or Smooth Quartz | Stone Slab or Sandstone Slab or Red Sandstone Slab or Quartz Slab | <img src="https://gm4.maximumfx.nl/images/Crafting_Recipes/Empty.png" width="216" height="124"> |
+| Smooth Stone or Smooth Sandstone or <br> Smooth Red Sandstone or Smooth Quartz | Stone Slab or Sandstone Slab or <br> Red Sandstone Slab or Quartz Slab | <img src="https://gm4.maximumfx.nl/images/Crafting_Recipes/Empty.png" width="216" height="124"> |
 | Quartz | Quartz Block | <img src="https://gm4.maximumfx.nl/images/Crafting_Recipes/Empty.png" width="216" height="124"> |
