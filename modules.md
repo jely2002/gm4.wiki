@@ -40,5 +40,5 @@ Here you can find an overview of all the Gamemode 4 modules and if they are/will
 | Undead Players | Yes | Not started
 | Vertical Rails | Yes | Not started
 | Weighted Armour | Yes | In development
-| XP Storage | Yes | Not started
-| Zauber Cauldrons | Yes | Not started
+| XP Storage | Yes | Done
+| Zauber Cauldrons | Yes | In development
