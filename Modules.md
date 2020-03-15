@@ -1,4 +1,3 @@
-# Modules
 Here you can find an overview of all the Gamemode 4 modules and if they are/will be included in this plugin.
 
 | Module name  | Will be implemented | Development status |
