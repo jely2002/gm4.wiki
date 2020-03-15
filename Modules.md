@@ -10,6 +10,7 @@ Here you can find an overview of all the Gamemode 4 modules and if they are/will
 | Block Compressors | Yes | Not started
 | Boots of Ostara | Yes | Not started
 | Cooler Caves | Yes | In development
+| [Custom Crafter](https://github.com/jely2002/gm4/wiki/Custom-Crafter) | Yes | Done
 | Dangerous Dungeons | Yes | In development
 | Disassemblers | Yes | In development
 | Equivalent Exchange | Yes | In development
