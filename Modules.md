@@ -9,12 +9,14 @@ Here you can find an overview of all the Gamemode 4 modules and if they are/will
 | Blast Furnaces | Yes | In development
 | Block Compressors | Yes | Not started
 | Boots of Ostara | Yes | Not started
+| Cooler Caves | Yes | In development
+| Dangerous Dungeons | Yes | In development
 | Disassemblers | Yes | In development
 | Equivalent Exchange | Yes | In development
 | [Standard Crafting](https://github.com/jely2002/gm4/wiki/Standard-Crafting) | Yes | Done
 | [Record Crafting](https://github.com/jely2002/gm4/wiki/Record-Crafting) | Yes | Done
 | [Master Crafting](https://github.com/jely2002/gm4/wiki/Master-Crafting) | Yes | Done
-| Orbis (all modules) | Yes | In development
+| Orbis (Custom Terrain) | Yes | In development
 | Desire Lines | Yes | In development
 | Enchantment Extractors | Yes | Not started
 | Ender Hoppers | Yes | Done
@@ -35,6 +37,7 @@ Here you can find an overview of all the Gamemode 4 modules and if they are/will
 | Sunken Treasure | Yes | Not started
 | Sweethearts | Yes | Not started
 | TNT Landmines | Yes | Not started
+| Tower Structures | Yes | In development
 | Trapped Signs | Yes | Done
 | Undead Players | Yes | Not started
 | Vertical Rails | Yes | Not started
