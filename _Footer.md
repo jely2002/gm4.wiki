@@ -1,1 +1,1 @@
-[Gamemode 4](https://gm4.co) was originally created by Sparks for Vanilla Minecraft and is now adapted for Spigot by @jely2002 and @MaximumFX.
+[Gamemode 4](https://gm4.co) was originally created by Sparks for Vanilla Minecraft and is now adapted for Spigot by [jely2002](https://github.com/jely2002) and [MaximumFX](https://github.com/MaximumFX).
