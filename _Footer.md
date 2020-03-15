@@ -1,0 +1,1 @@
+> Gamemode 4 was originally created by Sparks, but is now open source on Github. Gamemode 4 is run by Sparks, SpecialBuilder32, Bloo, and Spider.
