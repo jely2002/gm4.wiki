@@ -1,1 +1,1 @@
-> Gamemode 4 was originally created by Sparks, but is now open source on Github. Gamemode 4 is run by Sparks, SpecialBuilder32, Bloo, and Spider.
+[Gamemode 4](https://gm4.co) was originally created by Sparks for Vanilla Minecraft and is now adapted for Spigot by @jely2002 and @MaximumFX.
