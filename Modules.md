@@ -39,7 +39,7 @@ Here you can find an overview of all the Gamemode 4 modules and if they are/will
 | Sweethearts | Yes | Not started
 | TNT Landmines | Yes | Not started
 | Tower Structures | Yes | In development
-| Trapped Signs | Yes | Done
+| [Trapped Signs](http://github.com/jely2002/gm4/wiki/Trapped-Signs) | Yes | Done
 | Undead Players | Yes | Not started
 | Vertical Rails | Yes | Not started
 | Weighted Armour | Yes | In development
