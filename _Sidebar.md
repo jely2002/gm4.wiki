@@ -8,3 +8,4 @@
 * [Custom Crafter](http://github.com/jely2002/gm4/wiki/Custom-Crafter)
   * [Standard Crafting](https://github.com/jely2002/gm4/wiki/Standard-Crafting)
   * [Record Crafting](https://github.com/jely2002/gm4/wiki/Record-Crafting)
+  * [Master Crafting](https://github.com/jely2002/gm4/wiki/Master-Crafting)
