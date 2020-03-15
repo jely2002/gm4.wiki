@@ -1,5 +1,4 @@
-# Permission
-Gamemode 4 has a couple permissions:
+Gamemode 4 has a couple of permissions:
 * **gm4.reload**  
   Players with this permission may reload the plugin.
 
