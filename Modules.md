@@ -11,9 +11,9 @@ Here you can find an overview of all the Gamemode 4 modules and if they are/will
 | Boots of Ostara | Yes | Not started
 | Disassemblers | Yes | In development
 | Equivalent Exchange | Yes | In development
-| Master Crafting | Yes | Done
-| Record Crafting | Yes | Done
-| Standard Crafting | Yes | Done
+| [Standard Crafting](https://github.com/jely2002/gm4/wiki/Standard-Crafting) | Yes | Done
+| [Record Crafting](https://github.com/jely2002/gm4/wiki/Record-Crafting) | Yes | Done
+| [Master Crafting](https://github.com/jely2002/gm4/wiki/Master-Crafting) | Yes | Done
 | Orbis (all modules) | Yes | In development
 | Desire Lines | Yes | In development
 | Enchantment Extractors | Yes | Not started
