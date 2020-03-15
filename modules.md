@@ -15,7 +15,7 @@ Here you can find an overview of all the Gamemode 4 modules and if they are/will
 | Master Crafting | Yes | Done
 | Record Crafting | Yes | Done
 | Standard Crafting | Yes | Done
-| Custom Terrain (all modules) | No | Not started
+| Orbis (all modules) | No | In development
 | Desire Lines | Yes | In development
 | Enchantment Extractors | Yes | Not started
 | Ender Hoppers | Yes | Not started
