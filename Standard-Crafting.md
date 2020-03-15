@@ -1,4 +1,3 @@
-# Standard Crafting
 This module adds some additional crafting recipes for vanilla items, using a [Custom Crafter](https://github.com/jely2002/gm4/wiki/Custom-Crafter).
 
 ## Recipes
