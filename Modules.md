@@ -4,7 +4,7 @@ Here you can find an overview of all the Gamemode 4 modules and if they are/will
 | ------------- | ------------- | ------------- |
 | Bat Grenades | Yes  | Done
 | Better Armor Stands  | Yes  |  In development
-| Better Fire | Yes | In development
+| Better Fire | Yes | Done
 | Better Slime Blocks | No | Not started
 | Blast Furnaces | Yes | In development
 | Block Compressors | Yes | Not started
@@ -21,7 +21,7 @@ Here you can find an overview of all the Gamemode 4 modules and if they are/will
 | Desire Lines | Yes | In development
 | Enchantment Extractors | Yes | Not started
 | Ender Hoppers | Yes | Done
-| Enderman Support Class | Yes | In development
+| Enderman Support Class | Yes | Done
 | Heart Canisters | Yes | In development
 | Ink Spitting Squid | Yes | Done
 | Lightning Rods | Yes | Done
@@ -29,7 +29,7 @@ Here you can find an overview of all the Gamemode 4 modules and if they are/will
 | Mob conversion | No | Not started
 | Phantom Scarecrows | Yes | Not started
 | Pig Tractors | Yes | Not started
-| Potion Swords | Yes | Not started
+| Potion Swords | Yes | Done
 | Shroomites | Yes | Not started
 | Social Creepers | No | Not started
 | Soul Probes | Yes | Done
