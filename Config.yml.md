@@ -1,4 +1,4 @@
-This file contains all the settings for Gamemode 4. All settings are ordered per module. You have the option to disable a modules as well.
+This file contains all the settings for Gamemode 4. All settings are sorted per module. You have the option to disable modules you don't like as well.
 
 **Config.yml**
 ```yaml
