@@ -1,5 +1,5 @@
 Gamemode 4 uses two config files in its plugin folder.
 
-The first file: [config.yml](https://github.com/jely2002/gm4/wiki/config_yml), reside all the settings you are allowed to change. Such as enabling/disabling a certain module, or changing settings for a certain module. 
+- [Config.yml](https://github.com/jely2002/gm4/wiki/config_yml), this file contains all the settings you are allowed to change. Such as enabling/disabling certain modules, or changing the settings of a module. 
 
-The second one is called [data.yml](https://github.com/jely2002/gm4/wiki/data_yml), this is where the plugin stores data you are not supposed to touch. If you do touch this, you could mess up player data and the plugin in general. 
+- [Data.yml](https://github.com/jely2002/gm4/wiki/data_yml), this is where the plugin stores data you are not supposed to touch, such as player data. Gamemode 4 might stop working or show unexpected behavior when this file is edited.
