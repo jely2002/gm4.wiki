@@ -4,6 +4,7 @@
 #### [Configs](http://github.com/jely2002/gm4/wiki/Configs)
 * [Config.yml](http://github.com/jely2002/gm4/wiki/Config.yml)
 * [Data.yml](http://github.com/jely2002/gm4/wiki/Data.yml)
+#### [Advancements](http://github.com/jely2002/gm4/wiki/Advancements)
 #### [Modules](http://github.com/jely2002/gm4/wiki/Modules)
 * [Custom Crafter](http://github.com/jely2002/gm4/wiki/Custom-Crafter)
   * [Standard Crafting](https://github.com/jely2002/gm4/wiki/Standard-Crafting)
